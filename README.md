@@ -1,7 +1,6 @@
 # MountainCar Reinforcement Learning — GUI
 
-A desktop GUI front-end for your four MountainCar lab notebooks. Instead of
-running notebook cells, you pick an algorithm, press **Train**, watch the reward
+A desktop GUI front-end for your four algorithms related to RL. you pick an algorithm, press **Train**, watch the reward
 graph climb, and then **Watch** the car drive up the hill to the flag.
 
 ![preview](gui_preview.png)
